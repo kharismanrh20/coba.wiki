@@ -1,1 +1,1 @@
-![](https://www.figma.com/file/jbjbjT1Jcg14VC0wF6cyap/healthyhabit?node-id=0%3A1)
+ ![Boni](/Assets/Images/Boni.png)"Maskot BlankOn" ![logo](http://wiki.ubuntu-id.org/BlankOn/Artwork?action=AttachFile&do=get&target=blankon2007logo.png) 
